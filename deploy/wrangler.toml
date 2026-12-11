@@ -2,6 +2,10 @@ name = "scarlett-cn-proxy"
 main = "cloudflare-worker.js"
 compatibility_date = "2025-01-01"
 
+routes = [
+  { pattern = "hugh.jmj.rest", custom_domain = true }
+]
+
 [vars]
 # 改成你的 Vercel 部署地址
 ORIGIN = "https://YOUR_APP.vercel.app"
